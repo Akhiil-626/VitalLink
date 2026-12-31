@@ -62,7 +62,7 @@ export function AppRoutes() {
           element={
             <Suspense
               fallback={
-                <div className="flex min-h-screen items-center justify-center bg-[#000000] text-[#ffffff]">
+                <div className="flex min-h-screen items-center justify-center bg-[var(--vl-bg-canvas)] text-[var(--vl-ink-primary)]">
                   <LoadingIndicator label="Loading VitalLink…" />
                 </div>
               }
