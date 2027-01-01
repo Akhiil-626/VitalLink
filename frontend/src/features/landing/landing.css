@@ -1,5 +1,5 @@
 .vl-landing-root {
-  --vl-land-bg: var(--vl-bg-canvas);
+  --vl-land-bg: #f7f6f3;
   --vl-land-surface: var(--vl-bg-surface);
   --vl-land-surface-elevated: var(--vl-bg-subtle);
   --vl-land-surface-hover: var(--vl-bg-subtle);
